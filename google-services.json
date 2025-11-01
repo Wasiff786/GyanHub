@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "88102491007",
+    "firebase_url": "https://gyanhub-app-default-rtdb.firebaseio.com",
+    "project_id": "gyanhub-app",
+    "storage_bucket": "gyanhub-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:88102491007:android:f6807987c5057f3753004a",
+        "android_client_info": {
+          "package_name": "com.digii.gyanhub"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "88102491007-t2gl0fg0cg35q0m1ja3ko4d6v66tgaaq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0Fd3FEVh1WvX31YQVGQA19dxuQIkyoqg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "88102491007-t2gl0fg0cg35q0m1ja3ko4d6v66tgaaq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
